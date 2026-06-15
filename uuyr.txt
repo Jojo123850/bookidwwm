@@ -1,0 +1,1 @@
+jikjv& C:/Users/LAPLATEFORME.IO/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/wamp64/www/exophp/exojournal.py

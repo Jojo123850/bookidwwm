@@ -1,0 +1,15 @@
+*{
+    margin: auto;
+
+}
+
+form{
+    max-width:1920px ;
+    align-items: center;
+    display: grid;
+    padding-top: 40px;
+    padding-left: 15px;
+    padding-right: 15px;
+
+
+}
